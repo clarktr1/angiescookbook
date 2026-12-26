@@ -7,3 +7,8 @@ const client = contenful.createClient({
 })
 
 export { client }
+
+// Resize and re-encode a Contentful asset via its Images API.
+export function ctfImage(url, width) {
+  return url ? `${url}?w=${width}&fm=webp&q=75` : ''
+}

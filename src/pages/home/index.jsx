@@ -1,11 +1,10 @@
-import '../../App.css'
 import { Helmet } from 'react-helmet'
 import RecipeList from '../../components/recipes'
 import logo from '../../assets/leaf.png'
 
 export default function Home() {
     return(
-        <div className='flex justify-center items-center flex-col w-full h-full m-0 p-0'>
+        <div className='w-full'>
           <title>Angie's Cookbook</title>
           <Helmet>
        
