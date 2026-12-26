@@ -51,15 +51,19 @@ const ShareWidget = ({ recipe }) => {
   };
 
   return (
-    <div className="flex items-center space-x-4 p-4 max-w-fit">
-      <i
-        onClick={handlePrint}
-        className="fas fa-print px-4 py-2 rounded-lg bg-blue-700 text-white hover:bg-blue-800 transition"
-      />
-      <i
-        onClick={handleCopyLink}
-        className=" fas fa-link px-4 py-2 rounded-lg bg-green-500 text-white hover:bg-green-600 transition"
-      />
+    <div className="flex items-center gap-2">
+      <button onClick={handlePrint} aria-label="Print recipe" title="Print recipe" className="inline-flex items-center justify-center w-10 h-10 rounded-lg border border-chestnut/60 bg-white text-stone-700 hover:text-rustic hover:bg-chestnut/20 transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+          <rect x="6" y="14" width="12" height="8" />
+        </svg>
+      </button>
+      <button onClick={handleCopyLink} aria-label="Copy link" title="Copy link" className="inline-flex items-center justify-center w-10 h-10 rounded-lg border border-chestnut/60 bg-white text-stone-700 hover:text-rustic hover:bg-chestnut/20 transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+        </svg>
+      </button>
     </div>
   );
 };
